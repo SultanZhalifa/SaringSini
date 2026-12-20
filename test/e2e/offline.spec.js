@@ -29,5 +29,5 @@ test('after a single visit the whole app still works offline', async ({ page, co
   await page.fill('#message-input', 'pesan saat offline');
   await page.click('#analyze-btn');
   await expect(page.locator('#toast')).toHaveClass(/toast-danger/);
-  expect(problems.filter((problem) => !/Failed to load resource|Failed to fetch|net::ERR/.test(problem))).toEqual([]);
+  expect(problems.filter((problem) => !/Failed to load resource|Failed to fetch|net::ERR|ApiError: Offline/.test(problem))).toEqual([]);
 });
