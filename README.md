@@ -70,7 +70,7 @@ Perilaku berikut didasarkan pada implementasi saat ini:
 
 - Teks, URL, riwayat coaching, template balasan, dan media yang dianalisis dikirim dari server ke layanan Gemini untuk menghasilkan respons.
 - File upload dibatasi 5 MB dan diterima melalui penyimpanan in-memory Multer. Aplikasi tidak menulis file upload tersebut ke `data/community.json`.
-- Setelah analisis, potongan teks pesan—atau klaim pertama yang dihasilkan AI ketika tidak ada teks—dapat otomatis ditambahkan ke feed komunitas demonstrasi. Potongan dipangkas hingga 110 karakter; nomor telepon, email, dan deretan angka panjang disamarkan (best effort), dan untuk pemeriksaan URL hanya nama host yang ditampilkan. Perilaku ini dapat dimatikan dengan `COMMUNITY_AUTO_PUBLISH=false`.
+- Setelah analisis, potongan teks pesan (atau klaim pertama yang dihasilkan AI ketika tidak ada teks) dapat otomatis ditambahkan ke feed komunitas demonstrasi. Potongan dipangkas hingga 110 karakter; nomor telepon, email, dan deretan angka panjang disamarkan (best effort), dan untuk pemeriksaan URL hanya nama host yang ditampilkan. Perilaku ini dapat dimatikan dengan `COMMUNITY_AUTO_PUBLISH=false`.
 - Feed tersebut, termasuk potongan teks, skor/label AI, jumlah dukungan, dan hash dari UUID klien yang sudah mendukung suatu entri, ditulis ke `data/community.json` pada instance server. Daftar pendukung tidak pernah dikirim ke klien.
 - UUID klien dibuat dan disimpan di browser. Ketika pengguna mendukung entri komunitas, UUID itu dikirim ke server, yang hanya menyimpan hash-nya untuk mencegah dukungan berulang pada instance tersebut.
 
