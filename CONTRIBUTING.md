@@ -1,6 +1,6 @@
 # Berkontribusi untuk SaringSini
 
-Terima kasih atas minat Anda untuk berkontribusi ke **SaringSini** — platform bertenaga AI untuk membantu keluarga Indonesia menyaring hoaks di grup WhatsApp tanpa merusak silaturahmi. 🙏
+Terima kasih atas minat Anda untuk berkontribusi ke **SaringSini** yang membantu keluarga Indonesia menyaring hoaks di grup WhatsApp tanpa merusak silaturahmi.
 
 Kontribusi dalam bentuk apa pun sangat kami hargai: laporan bug, ide fitur, perbaikan dokumentasi, terjemahan, hingga kode. Dokumen ini menjelaskan cara ikut berkontribusi.
 
@@ -26,12 +26,12 @@ Kontribusi dalam bentuk apa pun sangat kami hargai: laporan bug, ide fitur, perb
 
 Ada banyak cara untuk membantu, tidak harus menulis kode:
 
-- 🐛 **Melaporkan bug** melalui [issue tracker](../../issues/new/choose).
-- 💡 **Mengusulkan fitur** atau perbaikan alur pengguna.
-- 📖 **Memperbaiki dokumentasi** — typo, penjelasan yang kurang jelas, contoh yang salah.
-- 🌐 **Menambah/menyempurnakan template bahasa daerah** (Jawa, Sunda, Minang, Batak, dll).
-- ♿ **Meningkatkan aksesibilitas** (WCAG 2.1 AA).
-- 🧪 **Menulis atau memperbaiki test dan smoke check.**
+- **Melaporkan bug** melalui [issue tracker](../../issues/new/choose).
+- **Mengusulkan fitur** atau perbaikan alur pengguna.
+- **Memperbaiki dokumentasi** — typo, penjelasan yang kurang jelas, contoh yang salah.
+- **Menambah/menyempurnakan template bahasa daerah** (Jawa, Sunda, Minang, Batak, dll).
+- **Meningkatkan aksesibilitas** (WCAG 2.1 AA).
+- **Menulis atau memperbaiki test dan smoke check.**
 
 ## Menyiapkan Lingkungan Pengembangan
 
@@ -133,4 +133,4 @@ Baru pertama kali? Cari label:
 - [`help wanted`](../../labels/help%20wanted) — butuh bantuan tambahan.
 - [`documentation`](../../labels/documentation) — perbaikan dokumentasi.
 
-Silakan komentari issue yang ingin Anda kerjakan agar tidak ada pekerjaan ganda. Kami akan membantu Anda selama prosesnya. Selamat berkontribusi! 🚀
+Silakan komentari issue yang ingin Anda kerjakan agar tidak ada pekerjaan ganda. Kami akan membantu Anda selama prosesnya. Selamat berkontribusi!

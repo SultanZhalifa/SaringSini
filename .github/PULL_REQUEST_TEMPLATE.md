@@ -9,12 +9,12 @@ Closes #
 
 ## Jenis Perubahan
 
-- [ ] 🐛 Perbaikan bug (perubahan non-breaking yang memperbaiki masalah)
-- [ ] ✨ Fitur baru (perubahan non-breaking yang menambah fungsionalitas)
-- [ ] 💥 Breaking change (perubahan yang memengaruhi fungsionalitas yang ada)
-- [ ] 📖 Dokumentasi
-- [ ] ♻️ Refactor / perapian kode
-- [ ] ♿ Aksesibilitas
+- [ ] Perbaikan bug (perubahan non-breaking yang memperbaiki masalah)
+- [ ] Fitur baru (perubahan non-breaking yang menambah fungsionalitas)
+- [ ] Breaking change (perubahan yang memengaruhi fungsionalitas yang ada)
+- [ ] Dokumentasi
+- [ ] Refactor / perapian kode
+- [ ] Aksesibilitas
 
 ## Bagaimana Diuji?
 

@@ -57,7 +57,7 @@
     line-height: 1.5;
 }
 
-/* ---------- SETUP PHASE ---------- */
+/* SETUP PHASE */
 
 .coach-setup {
     display: flex;
@@ -248,7 +248,7 @@
     height: 17px;
 }
 
-/* ---------- CHAT PHASE ---------- */
+/* CHAT PHASE */
 
 .coach-chat-wrap {
     display: flex;
@@ -484,7 +484,7 @@
     height: 18px;
 }
 
-/* ---------- EVALUATION RESULT ---------- */
+/* EVALUATION RESULT */
 
 .coach-eval-wrap {
     display: flex;
